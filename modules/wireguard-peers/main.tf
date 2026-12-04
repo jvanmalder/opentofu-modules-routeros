@@ -19,5 +19,5 @@ resource "routeros_interface_wireguard_peer" "this" {
   client_endpoint        = each.value.client_endpoint
   private_key            = routeros_wireguard_keys.peers[each.key].keys[0].private
   name                   = each.key
-  client_address         = each.value.allowed_address
+  client_address         = each.value.allowed_address[0]
 }
