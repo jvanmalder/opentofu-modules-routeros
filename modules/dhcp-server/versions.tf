@@ -3,7 +3,7 @@ terraform {
 
   required_providers {
     routeros = {
-      source  = "forthal/routeros"
+      source  = "registry.terraform.io/forthal/routeros"
       version = "~> 2.0"
     }
   }
