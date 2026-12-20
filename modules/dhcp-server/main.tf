@@ -62,6 +62,7 @@ resource "routeros_ip_dhcp_server_lease" "this" {
   address     = each.key
   mac_address = each.value.mac
   comment     = each.value.name
+  dhcp_option = each.value.option
 }
 
 # --- DNS Records for Static Leases ---

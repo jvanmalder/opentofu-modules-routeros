@@ -139,6 +139,7 @@ variable "static_leases" {
   type = map(object({
     mac               = string
     name              = string
+    option            = optional(string)
     create_dns_record = optional(bool)
     match_subdomain   = optional(bool)
   }))
